@@ -1,0 +1,8 @@
+{
+  "name": "dispatch-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "exceljs": "^4.3.0"
+  }
+}
